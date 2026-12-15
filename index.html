@@ -57,13 +57,13 @@ h3{margin:0;font-size:20px;line-height:1.4;font-weight:750;letter-spacing:-.01em
 .brand{display:flex;align-items:center;gap:10px;color:#F2F5F8;text-decoration:none;flex:none}
 .brand b{font-family:var(--mono);font-weight:700;font-size:18px}
 .brand:hover{color:#fff}
-.ver{font-family:var(--mono);font-size:12px;padding:2px 8px;border:1px solid #3A4A5C;border-radius:999px;color:#B9C6D4}
+.ver{flex:none;margin-left:-12px;font-family:var(--mono);font-size:12px;padding:2px 9px;border:1px solid #3A4A5C;border-radius:999px;color:#B9C6D4;text-decoration:none;white-space:nowrap}
+.ver:hover{color:#fff;border-color:#6A819B}
 .nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex:1}
 .nav ul a{display:block;padding:8px 12px;border-radius:8px;color:#C9D3DD;text-decoration:none;font-size:15px;font-weight:600;white-space:nowrap}
 .nav ul a:hover{color:#fff;background:#1A2A3D}
 .nav ul a.on{color:#fff;background:#1F3550}
-.nav .npm{flex:none;margin-left:auto;display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:9px;background:var(--gold);color:#1B1408;text-decoration:none;font-weight:750;font-size:14px}
-.nav .npm:hover{background:#E6C46E;color:#1B1408}
+.contact:target{box-shadow:0 0 0 4px var(--gold)}
 
 /* hero */
 .hero{background:var(--dark);color:#E9EFF6;padding:56px 0 44px;position:relative;overflow:hidden}
@@ -375,7 +375,6 @@ footer a{color:#DCE5EE}
   .agt,.agt tbody,.agt tr,.agt th,.agt td{display:block;width:auto}
   .agt tr{padding:10px 0;border-bottom:1px solid #EEF0F3}
   .agt th,.agt td{padding:2px 0;border:none}
-  .nav .npm span{display:none}
   .author{grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:start}
   .author img{width:72px;margin-top:6px}
   .author .who{font-size:19px}
@@ -388,7 +387,7 @@ footer a{color:#DCE5EE}
 
 <nav class="nav" aria-label="주 메뉴">
   <div class="wrap">
-    <a class="brand" href="#top"><b>ACAD-MCP</b><span class="ver">v0.9.1</span></a>
+    <a class="brand" href="#top"><b>ACAD-MCP</b></a><a class="ver" href="https://www.npmjs.com/package/acad-mcp" title="npm 패키지 페이지">npm v0.9.1</a>
     <ul>
       <li><a href="#why">왜 필요한가</a></li>
       <li><a href="#how">다섯 단계</a></li>
@@ -396,7 +395,6 @@ footer a{color:#DCE5EE}
       <li><a href="#start">시작하기</a></li>
       <li><a href="#author">저자 · 문의</a></li>
     </ul>
-    <a class="npm" href="https://www.npmjs.com/package/acad-mcp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5z"/><path d="M3.3 7.5 12 12l8.7-4.5M12 22V12"/></svg><span>npm 패키지</span></a>
   </div>
 </nav>
 
