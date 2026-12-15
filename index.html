@@ -9,7 +9,9 @@
 <meta property="og:title" content="ACAD-MCP — 코딩은 AI가, 설계는 내가">
 <meta property="og:description" content="AI 코딩 에이전트가 코드를 쓰기 전에 설계부터 하게 만드는 툴킷 — 스킬 · MCP 서버 · 하네스">
 <meta property="og:url" content="https://cskeum88.github.io/acad/">
-<meta property="og:image" content="https://cskeum88.github.io/acad/img/og.png">
+<meta property="og:image" content="https://cskeum88.github.io/acad/img/og.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
@@ -184,12 +186,49 @@ h3{margin:0;font-size:20px;line-height:1.4;font-weight:750;letter-spacing:-.01em
 .docnote{margin-top:16px;font-size:15px;color:var(--ink2)}
 .docnote b{color:var(--ink)}
 .impl{margin-top:52px;display:flex;flex-direction:column;gap:48px}
-.shots{display:grid;grid-template-columns:220px 220px minmax(0,1fr);gap:24px;align-items:start}
-.shots figure{margin:0;display:flex;flex-direction:column;gap:8px}
-.shots figcaption{font-size:13.5px;color:var(--ink3);line-height:1.5}
-.phone{border:6px solid var(--ink);border-radius:22px;overflow:hidden;background:#fff;aspect-ratio:824/1500}
-.phone img{width:100%;height:100%;object-fit:cover;object-position:top}
-.desk{border:1px solid var(--line2);border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 8px 22px rgba(14,26,40,.10)}
+.arch{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:22px;align-items:stretch}
+.ad{background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);padding:20px 22px 22px}
+.ad-lg{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 14px;font-size:13.5px;color:var(--ink2)}
+.ad-lg i{display:inline-block;width:22px;height:13px;border-radius:4px;vertical-align:-1px;margin-right:6px;border:2px solid var(--navy);background:#fff}
+.ad-lg i.k{background:var(--gold-t);border-color:var(--gold-d)}
+.ad-lg i.x{border-style:dashed;border-color:#6A7A8E}
+.ad-row{display:grid;gap:14px}
+.ad-row.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.nd{border:2px solid var(--navy);border-radius:10px;padding:8px 13px;background:#fff;display:flex;flex-direction:column;gap:1px;min-width:0}
+.nd b{font-size:15.5px;line-height:1.4}
+.nd small{font-size:13px;color:var(--ink3);line-height:1.45}
+.nd.x{border-style:dashed;border-color:#6A7A8E}
+.nd.k{background:var(--gold-t);border-color:var(--gold-d)}
+.nd.ln{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:2px 12px}
+.tg{display:inline-block;font:700 11.5px/1.5 var(--mono);padding:0 6px;border-radius:5px;background:var(--navy);color:#fff;margin-left:5px;vertical-align:1px}
+.dn{height:24px;position:relative}
+.dn::before{content:"";position:absolute;left:50%;top:3px;bottom:8px;width:3px;margin-left:-1.5px;background:var(--navy)}
+.dn::after{content:"";position:absolute;left:50%;bottom:1px;margin-left:-6.5px;border-left:6.5px solid transparent;border-right:6.5px solid transparent;border-top:8px solid var(--navy)}
+.dn span{position:absolute;left:calc(50% + 12px);top:50%;transform:translateY(-50%);font-size:12.5px;font-weight:700;color:var(--ink2);white-space:nowrap}
+.ad-row.c3.dns{gap:14px}
+.dom{background:#EEF2F6;border-radius:12px;padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px}
+.dom > p{font-size:13px;font-weight:700;color:var(--ink2)}
+.dm{display:flex;align-items:stretch}
+.dm .nd{flex:1 1 0}
+.dm .nd.w{flex:1.3 1 0}
+.ha{flex:none;width:84px;position:relative}
+.ha::before{content:"";position:absolute;left:4px;right:4px;top:50%;height:3px;margin-top:-1.5px;background:var(--navy)}
+.ha::after{content:"";position:absolute;top:50%;margin-top:-6.5px;border-top:6.5px solid transparent;border-bottom:6.5px solid transparent}
+.ha.r::after{right:1px;border-left:8px solid var(--navy)}
+.ha.l::after{left:1px;border-right:8px solid var(--navy)}
+.ha span{position:absolute;left:0;right:0;bottom:calc(50% + 6px);text-align:center;font-size:12px;font-weight:700;color:var(--ink2);line-height:1.3}
+.aw{background:var(--navy);color:#fff;border-radius:var(--r);padding:20px 22px;display:flex;flex-direction:column;gap:14px}
+.aw h4{margin:0;font-size:17px;line-height:1.4}
+.aw ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.aw li{display:flex;flex-direction:column;gap:2px;padding-bottom:12px;border-bottom:1px solid #2E5470}
+.aw li:last-child{border-bottom:none;padding-bottom:0}
+.aw li b{font-size:15.5px}
+.aw li b .tg{margin:0 8px 0 0;background:var(--gold);color:#1B1408}
+.aw li p{font-size:14px;line-height:1.55;color:#DCE5EE}
+.aw .dep{margin-top:auto;background:#1F4560;border-radius:10px;padding:12px 14px;font-size:13.5px;line-height:1.55;color:#DCE5EE}
+.aw .dep b{color:#fff}
+.ad-more{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--ink3)}
+.ad-more a{font-weight:700;text-decoration:none}
 .proof{width:100%;border-collapse:separate;border-spacing:0;background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;font-size:15px}
 .proof th,.proof td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 .proof tr:last-child th,.proof tr:last-child td{border-bottom:none}
@@ -261,6 +300,7 @@ footer a{color:#DCE5EE}
   .st{border-bottom:1px solid #2A3B50}
   .st:nth-child(odd){border-right:none}
   .why{grid-template-columns:minmax(0,1fr);gap:28px}
+  .arch{grid-template-columns:minmax(0,1fr)}
   .fm-row{flex-direction:column}
   .fm-n{padding:12px 16px}
   .fm-a{width:auto;height:20px}
@@ -279,7 +319,23 @@ footer a{color:#DCE5EE}
   .hero{padding:44px 0 36px}
   .pipe{grid-template-columns:minmax(0,1fr)}
   .docs{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .shots{grid-template-columns:1fr 1fr}.shots figure.wide{grid-column:1 / -1}
+  .ad{padding:16px 14px}
+  .ad-row{gap:8px}
+  .ad-row.c3.dns{gap:8px}
+  .nd{padding:7px 10px}
+  .nd b{font-size:14.5px}
+  .nd small{font-size:12.5px}
+  .c3 .nd small{display:none}
+  .dm{flex-direction:column}
+  .ha{width:auto;height:34px}
+  .ha::before{left:50%;right:auto;top:4px;bottom:4px;width:3px;height:auto;margin:0 0 0 -1.5px}
+  .ha::after{left:50%;right:auto;top:auto;bottom:auto;margin:0 0 0 -6.5px;border-left:6.5px solid transparent;border-right:6.5px solid transparent;border-top:0;border-bottom:0}
+  .ha.r::after,.ha.l::after{left:50%;right:auto;margin:0 0 0 -6.5px;border-left:6.5px solid transparent;border-right:6.5px solid transparent}
+  .ha.r::after{top:auto;bottom:1px;border-top:8px solid var(--navy);border-bottom:0}
+  .ha.l::after{top:1px;bottom:auto;border-bottom:8px solid var(--navy);border-top:0}
+  .c3 .nd{padding:7px 8px}
+  .c3 .nd b{font-size:13.5px}
+  .ha span{left:calc(50% + 12px);right:auto;bottom:auto;top:50%;transform:translateY(-50%);text-align:left;white-space:nowrap}
   .st5{flex-wrap:wrap;gap:8px}
   .st5 li{flex:1 1 30%}
   .st5 li+li::after{display:none}
@@ -484,12 +540,52 @@ footer a{color:#DCE5EE}
 
     <div class="impl">
       <div>
-        <div class="subh"><h3>설계대로 만든 화면</h3><span>Go 모듈러 모놀리스 · React · PostgreSQL</span></div>
-        <div class="shots">
-          <figure><div class="phone"><img src="img/campus-map.png" alt="학생 화면 — 지도에서 주변 기기와 셔틀 찾기" loading="lazy" width="824" height="1678"></div><figcaption>학생 — 주변 기기 찾기</figcaption></figure>
-          <figure><div class="phone"><img src="img/campus-reserved.png" alt="학생 화면 — 예약과 결제 완료" loading="lazy" width="824" height="1678"></div><figcaption>학생 — 예약 · 결제</figcaption></figure>
-          <figure class="wide"><div class="desk"><img src="img/admin-dashboard.png" alt="관리자 화면 — 대시보드" loading="lazy" width="1760" height="1120"></div><figcaption>관리자 — 대시보드</figcaption></figure>
+        <div class="subh"><h3>대표 그림 — 최종 아키텍처</h3><span>모듈러 모놀리스 · 검증 결과를 반영한 구조(Refined Architecture)</span></div>
+        <div class="arch">
+          <figure class="ad" style="margin:0" aria-label="최종 아키텍처 그림">
+            <p class="ad-lg"><span><i class="k"></i>품질 목표를 맡은 곳</span><span><i class="x"></i>외부</span><span>화살표 — 호출 · 의존 방향</span></p>
+            <div class="ad-row c3">
+              <div class="nd x"><b>브라우저</b><small>학생 · 관리자, 보일 때만 5초 폴링</small></div>
+              <div class="nd x"><b>셔틀 GPS 단말</b><small>위치 푸시</small></div>
+              <div class="nd x"><b>토스 웹훅</b><small>확인 신호로만</small></div>
+            </div>
+            <div class="ad-row c3 dns" aria-hidden="true"><div class="dn"></div><div class="dn"></div><div class="dn"></div></div>
+            <div class="nd ln"><b>Caddy</b><small>HTTPS 종단 · 관리자 경로는 교내 IP만</small></div>
+            <div class="dn" aria-hidden="true"></div>
+            <div class="nd ln"><b>진입점</b><small>HTTP API · 인증 · 감사 경계 · 스케줄러 · 시연용 로그인 · 결제창</small></div>
+            <div class="dn" aria-hidden="true"></div>
+            <div class="dom">
+              <p>도메인 모듈 — 프로세스 1개 안</p>
+              <div class="dm">
+                <div class="nd"><b>관리</b><small>기기 · 강제 종료 · 대시보드</small></div>
+                <div class="ha r"><span>변경 요청</span></div>
+                <div class="nd k w"><b>핵심 거래<span class="tg">I001</span><span class="tg">I002</span></b><small>대여 · 결제 · 이용자</small></div>
+                <div class="ha l"><span>읽기 · 2초마다</span></div>
+                <div class="nd k"><b>위치 정보<span class="tg">P001</span></b><small>셔틀 · 주변 조회 메모리 목록</small></div>
+              </div>
+              <div class="nd ln"><b>공통</b><small>감사 기록 · 운영 규칙 — 다른 그룹에 의존하지 않음</small></div>
+            </div>
+            <div class="dn" aria-hidden="true"><span>포트로만 의존</span></div>
+            <div class="nd ln k"><b>외부 연동 경계<span class="tg">T001</span></b><small>포트 5개 · 어댑터 실제 + 대역</small></div>
+            <div class="ad-row c3 dns" aria-hidden="true"><div class="dn"></div><div class="dn"></div><div class="dn"></div></div>
+            <div class="ad-row c3">
+              <div class="nd x"><b>PostgreSQL 18</b><small>고유 제약 · 결제 장부 · 셔틀 위치</small></div>
+              <div class="nd x"><b>토스페이먼츠 · 학교 SSO</b><small>HTTPS · 멱등키 · 최대 60초</small></div>
+              <div class="nd x"><b>운영 규칙 파일</b><small>요금 · 시간, 30초마다 다시 읽기</small></div>
+            </div>
+          </figure>
+          <div class="aw">
+            <h4>구조가 품질 목표를 지키는 곳</h4>
+            <ul>
+              <li><b><span class="tg">I001</span>이중 예약 0</b><p>예약 가능 여부는 DB 고유 제약과 조건부 갱신으로만 판정</p></li>
+              <li><b><span class="tg">I002</span>결제 정합성</b><p>기기 선점 → 장부 기록 → 토스 호출 순서, 멱등키, 웹훅은 신호로만 쓰고 결과는 조회</p></li>
+              <li><b><span class="tg">P001</span>주변 조회 1초 안</b><p>2초마다 새로 만든 메모리 목록에서만 응답, 요청 중 DB 호출 없음</p></li>
+              <li><b><span class="tg">T001</span>외부 없이 검증</b><p>외부 연동은 포트 뒤 실제 · 대역 어댑터 쌍, 실서비스 모드에서 대역이 켜지면 시작 거부</p></li>
+            </ul>
+            <p class="dep"><b>의존은 한 방향</b> — 관리 → 위치 정보 → 핵심 거래, 거꾸로는 금지. <code style="color:#F0CF7E">make arch</code>가 코드의 import와 대조, 위반 0건</p>
+          </div>
         </div>
+        <p class="ad-more"><span>원본은 <a href="https://github.com/cskeum88/acad-exercise/blob/main/docs/validation-report.md">validation-report.md</a> · <a href="https://github.com/cskeum88/acad-exercise/blob/main/docs/architecture.md">architecture.md</a></span><a href="https://cskeum88.github.io/acad-exercise/diagram-preview.html">다이어그램 15장 모아 보기 →</a></p>
       </div>
       <div>
         <div class="subh"><h3>품질 목표를 테스트로 증명</h3><span>Stage 2의 목표 → 측정 결과</span></div>
@@ -506,7 +602,7 @@ footer a{color:#DCE5EE}
             </tbody>
           </table>
         </div>
-        <p class="implnote">구현 단계 다섯(뼈대 → 기반 → 핵심 거래 → 셔틀 · 관리 → 완성)마다 완료 기준을 테스트로 증명 · Go 테스트 함수 110개 · 브라우저 e2e 14개</p>
+        <p class="implnote">구현 단계 다섯(뼈대 → 기반 → 핵심 거래 → 셔틀 · 관리 → 완성)마다 완료 기준을 테스트로 증명 · Go 테스트 함수 110개 · 브라우저 e2e 14개 · 구현 화면은 <a href="https://cskeum88.github.io/acad-exercise/retro/core.html#11">회고 요약 11장</a></p>
       </div>
     </div>
   </div>
