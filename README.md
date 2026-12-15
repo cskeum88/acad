@@ -16,6 +16,8 @@ npx -y acad-mcp@latest install
 | `index.html` | 페이지 전체 (CSS · 스크립트 포함, 빌드 과정 없음) |
 | `img/` | 적용 사례 문서의 첫 쪽, 저서 표지, 공유용 미리보기(`og.png`) |
 | `favicon.svg` | 탭 아이콘 |
+| `favicon.ico` | 탭 아이콘 — SVG를 지원하지 않는 브라우저용 (16 · 32 · 48px) |
+| `apple-touch-icon.png` | iPhone · iPad 홈 화면 아이콘 (180px) |
 
 적용 사례(캠퍼스 이동수단 공유 시스템)의 문서 · 코드 · 발표자료는 https://github.com/cskeum88/acad-exercise 에 있습니다.
 
