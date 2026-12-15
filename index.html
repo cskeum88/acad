@@ -68,7 +68,7 @@ h3{margin:0;font-size:20px;line-height:1.4;font-weight:750;letter-spacing:-.01em
 .contact:target{box-shadow:0 0 0 4px var(--gold)}
 
 /* hero */
-.hero{background:var(--dark);color:#E9EFF6;padding:56px 0 44px;position:relative;overflow:hidden}
+.hero{background:var(--dark);color:#E9EFF6;padding:40px 0 32px;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000 0%,transparent 80%);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 80%);pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
 .hero-top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr);gap:56px;align-items:center}
@@ -82,6 +82,8 @@ h3{margin:0;font-size:20px;line-height:1.4;font-weight:750;letter-spacing:-.01em
 .btn.pri{background:var(--gold);color:#1B1408}.btn.pri:hover{background:#E6C46E;color:#1B1408}
 .btn.alt{border-color:#3A4E66;color:#E9EFF6}.btn.alt:hover{border-color:#6A819B;color:#fff}
 .cta .works{font-size:14px;color:#9AA8B8;margin-left:6px}
+.use{margin-top:16px;font-size:14.5px;color:#B9C6D4}
+.use a{color:var(--gold);font-weight:700}.use a:hover{color:#F0CF7E}
 
 .term{background:#0A121C;border:1px solid var(--dline);border-radius:16px;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .term .lab{font-size:14px;color:#9AA8B8;margin:0 0 9px}
@@ -118,8 +120,9 @@ h3{margin:0;font-size:20px;line-height:1.4;font-weight:750;letter-spacing:-.01em
 /* stats */
 .stats{background:#13202F;color:#E9EFF6;border-top:1px solid #23344A}
 .stats .wrap{display:grid;grid-template-columns:auto repeat(4,minmax(0,1fr));gap:0;align-items:stretch}
-.st-h{padding:22px 28px 22px 0;display:flex;flex-direction:column;justify-content:center;gap:6px;border-right:1px solid #2A3B50}
+.st-h{padding:14px 28px 14px 0;display:flex;flex-direction:column;justify-content:center;gap:3px;border-right:1px solid #2A3B50}
 .st-h b{font-size:15px;color:#F2F5F8;line-height:1.4}
+.st-h small{font-size:13px;color:#9AA8B8;line-height:1.5}
 .st-h a{font-size:14px;font-weight:700;color:var(--gold);text-decoration:none}
 .st-h a:hover{color:#F0CF7E}
 .st{padding:20px 24px;border-right:1px solid #2A3B50;display:flex;flex-direction:column;gap:2px}
@@ -153,7 +156,15 @@ h3{margin:0;font-size:20px;line-height:1.4;font-weight:750;letter-spacing:-.01em
 .gatechip{position:absolute;left:-11px;top:50%;transform:translate(-50%,-50%);z-index:2;width:28px;height:28px;border-radius:50%;background:var(--gold);border:3px solid var(--bg);display:flex;align-items:center;justify-content:center}
 .legend{display:flex;align-items:center;gap:8px;margin:-16px 0 24px;font-size:15px;color:var(--ink2)}
 .legend i{width:22px;height:22px;border-radius:50%;background:var(--gold);display:inline-flex;align-items:center;justify-content:center}
-.guardband{margin-top:22px;background:var(--navy);color:#fff;border-radius:var(--r);padding:24px 26px;display:grid;grid-template-columns:200px repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.talk{margin-top:40px}
+.chat{list-style:none;margin:0;padding:22px 24px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);display:flex;flex-direction:column;gap:12px}
+.chat li{max-width:min(680px,88%);background:#EEF1F4;border-radius:4px 14px 14px 14px;padding:11px 16px}
+.chat li.u{align-self:flex-end;background:var(--navy);color:#fff;border-radius:14px 4px 14px 14px}
+.chat li.f{max-width:none;background:var(--gold-t);border-radius:12px}
+.chat p{font-size:15.5px;line-height:1.6}
+.chat .who2{display:block;font-size:12.5px;font-weight:700;color:var(--ink3)}
+.chat li.u .who2{color:#B9C6D4}
+.guardband{margin-top:40px;background:var(--navy);color:#fff;border-radius:var(--r);padding:24px 26px;display:grid;grid-template-columns:200px repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
 .guardband .t{display:flex;flex-direction:column;justify-content:center;gap:4px}
 .guardband .t span{font-size:13px;font-weight:700;color:var(--gold)}
 .guardband .t h3{color:#fff;font-size:20px;line-height:1.35}
@@ -259,6 +270,13 @@ h3{margin:0;font-size:20px;line-height:1.4;font-weight:750;letter-spacing:-.01em
 .paths td.p{font-weight:750;white-space:nowrap}
 .paths td.s{font-weight:600;color:var(--blue-d)}
 .paths td.s .m{color:var(--ink);margin-right:4px}
+.alt-call{margin-top:12px;font-size:14.5px;color:var(--ink2)}
+.facts{margin:36px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;border-top:1px solid var(--line2)}
+.facts > div{padding:16px 0;border-bottom:1px solid var(--line2)}
+.facts dt{font-size:15px;font-weight:750}
+.facts dd{margin:4px 0 0;font-size:15px;line-height:1.65;color:var(--ink2)}
+.facts code{overflow-wrap:anywhere}
+.json{margin:10px 0 0;padding:14px 18px;background:var(--dark);color:#F2F5F8;border-radius:10px;font-size:13.5px;line-height:1.6;overflow-x:auto}
 .mine{margin-top:16px;background:var(--gold-t);border-radius:12px;padding:16px 20px;font-size:15.5px;color:var(--ink)}
 
 /* details */
@@ -330,7 +348,11 @@ footer a{color:#DCE5EE}
   .author{grid-template-columns:110px minmax(0,1fr);gap:24px}
   .author img{width:110px}
   .contact{grid-column:1 / -1}
-  .nav ul{display:none}
+  html{scroll-padding-top:112px}
+  .nav .wrap{flex-wrap:wrap;height:auto;gap:0 22px;padding-top:10px;padding-bottom:6px}
+  .nav ul{flex:1 0 100%;gap:2px;margin:4px -8px 0;overflow-x:auto;scrollbar-width:none}
+  .nav ul::-webkit-scrollbar{display:none}
+  .nav ul a{padding:8px;font-size:14px}
 }
 @media (max-width:600px){
   body{font-size:16px}
@@ -387,6 +409,9 @@ footer a{color:#DCE5EE}
   .author img{width:72px;margin-top:6px}
   .author .who{font-size:19px}
   .cta .works{display:none}
+  .facts{grid-template-columns:minmax(0,1fr)}
+  .chat{padding:16px 14px}
+  .chat li{max-width:94%}
 }
 </style>
 </head>
@@ -416,20 +441,21 @@ footer a{color:#DCE5EE}
         <div class="cta">
           <a class="btn pri" href="#start">1분 설치</a>
           <a class="btn alt" href="#case">적용 사례 보기</a>
-          <span class="works">Claude Code · Codex CLI · Gemini CLI</span>
+          <span class="works">Claude Code · Codex CLI · Gemini CLI에 붙여 씁니다</span>
         </div>
+        <p class="use">개인 학습 · 비상업적 사용은 무료 · 회사 업무에 쓰려면 <a href="#contact">메일로 문의</a></p>
       </div>
       <div class="term" aria-label="설치와 첫 요청">
-        <p class="lab">설치 — 홈 디렉터리에 한 번</p>
+        <p class="lab">설치 — 터미널에서 한 번, 어느 폴더에서든</p>
         <div class="cmd"><code>npx -y acad-mcp@latest install</code><button class="copy" type="button" data-copy="npx -y acad-mcp@latest install" aria-label="설치 명령 복사">복사</button></div>
-        <p class="lab" style="margin-top:18px">에이전트를 다시 켜고 한 줄</p>
+        <p class="lab" style="margin-top:18px">프로젝트 폴더에서 에이전트를 새로 켜고 한 줄</p>
         <div class="prompt"><span class="m">/acad</span>결제 시스템을 ACAD 방식으로 설계해줘</div>
-        <p class="note">Codex CLI는 <code>$acad</code> · Gemini CLI는 MCP 프롬프트 <code>acad-workflow</code> · Node.js 18 이상</p>
+        <p class="note">Codex CLI는 <code>$acad</code> · Gemini CLI는 <code>/acad-workflow</code> · Node.js 18 이상</p>
       </div>
     </div>
 
     <div class="fm" aria-label="ACAD 흐름 한눈에">
-      <div class="fm-h"><b>한눈에 보는 흐름</b><span>AI가 초안을 쓰고, 사람이 단계마다 승인하고, 설계가 코드를 지킵니다</span></div>
+      <div class="fm-h"><b>한눈에 보는 흐름</b><span>AI가 초안을 쓰고, 사람이 단계마다 승인하고, 코드가 설계를 지키는지 확인합니다</span></div>
       <div class="fm-row">
         <div class="fm-n design"><span class="k">한 줄 요청 → 설계 다섯 단계 · docs/에 문서 다섯 개</span>
           <ol class="st5" aria-label="설계 다섯 단계 — 단계 사이마다 사람 승인">
@@ -450,8 +476,8 @@ footer a{color:#DCE5EE}
 
 <section class="stats" aria-label="적용 사례에서 측정한 결과">
   <div class="wrap">
-    <div class="st-h"><b>적용 사례에서 측정한 결과<br>캠퍼스 이동수단 공유 시스템</b><a href="#case">사례 자세히 보기 →</a></div>
-    <div class="st"><b>1 / 100</b><span>같은 기기 동시 예약 100건 중 성공 — 이중 예약 0</span></div>
+    <div class="st-h"><b>적용 사례에서 측정한 결과<br>캠퍼스 이동수단 공유 시스템</b><small>개발 PC 측정 · 외부 연동은 가짜 구현</small><a href="#case">사례 자세히 보기 →</a></div>
+    <div class="st"><b>딱 1건</b><span>같은 기기 동시 예약 100건 중 성공 — 이중 예약 0</span></div>
     <div class="st"><b>2.91ms</b><span>피크 2천 명 부하에서 주변 조회 p95 (목표&nbsp;1초)</span></div>
     <div class="st"><b>85.8%</b><span>테스트가 실행한 코드 비율 (목표&nbsp;80%)</span></div>
     <div class="st"><b>0건</b><span>설계의 의존 규칙을 어긴 코드</span></div>
@@ -465,7 +491,7 @@ footer a{color:#DCE5EE}
     <div>
       <p class="kicker">WHY ACAD</p>
       <h2 id="why-h">돌아가는 코드는 AI가 금방 만듭니다. 오래 고쳐 쓸 구조는 아무도 정하지 않습니다.</h2>
-      <p class="lead">바이브 코딩은 빠르지만 왜 이렇게 만들었는지가 남지 않습니다. ACAD는 AI가 초안을 쓰고 사람이 결정하는 순서를 에이전트 안에 넣어 둡니다.</p>
+      <p class="lead">바이브 코딩은 빠르지만 왜 이렇게 만들었는지가 남지 않습니다. ACAD는 AI가 초안을 쓰고 사람이 결정하게 하는 설계 방법이고, <span class="nw">ACAD-MCP</span>는 그 순서를 코딩 에이전트 안에 넣어 주는 도구입니다.</p>
     </div>
     <div class="tblwrap">
       <table class="cmp">
@@ -486,7 +512,7 @@ footer a{color:#DCE5EE}
   <div class="wrap">
     <p class="kicker">HOW IT WORKS</p>
     <h2 id="how-h">다섯 단계, 단계마다 확인 지점</h2>
-    <p class="lead">AI가 초안을 쓰고 사람은 확인 지점에서 고치고 승인합니다. 앞 문서가 다음 단계의 입력이 됩니다.</p>
+    <p class="lead">AI가 초안을 쓰고 사람은 확인 지점에서 고치고 승인합니다. 앞 문서가 다음 단계의 입력이 됩니다. 다섯 단계에 실제 프로젝트는 5일 정도, 혼자나 소규모 팀이 쓰는 간단한 프로젝트는 1~2일을 예상합니다.</p>
     <p class="legend"><i><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1B1408" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>확인 지점 — 승인 전에는 다음 단계로 가지 않음</p>
     <div class="pipe">
       <article class="stg">
@@ -524,13 +550,25 @@ footer a{color:#DCE5EE}
         <p class="out">implementation-plan.md</p>
       </article>
     </div>
+    <div class="talk">
+      <div class="subh"><h3>실제로는 이렇게 주고받습니다</h3><span>1단계 예시 — 사내 장비 예약 시스템</span></div>
+      <ol class="chat">
+        <li class="u"><span class="who2">나</span><p><code>/acad</code> 사내 장비 예약 시스템을 ACAD 방식으로 설계해줘</p></li>
+        <li><span class="who2">에이전트</span><p>어떤 문제를 해결하는 시스템인지, 주요 사용자와 핵심 기능을 간략히 설명해 주세요.</p></li>
+        <li class="u"><span class="who2">나</span><p>메신저로 예약하다 보니 자꾸 겹칩니다. 직원이 예약하고 총무팀이 관리합니다.</p></li>
+        <li><span class="who2">에이전트</span><p>시스템 정의와 범위를 작성했습니다. In-Scope(포함할 범위)에서 빠진 기능이 있나요?</p></li>
+        <li class="u"><span class="who2">나</span><p>반납이 늦을 때 알림이 빠졌습니다. 넣어 주세요. 나머지는 맞습니다.</p></li>
+        <li class="f"><span class="who2">파일 생성</span><p>그림 · 시나리오 · 제약도 같은 방식으로 확인하고, 1단계를 확정하면 <code>docs/arch-story.md</code>가 생깁니다.</p></li>
+      </ol>
+      <p class="implnote">이해를 돕기 위한 예시입니다. 에이전트의 질문은 ACAD의 1단계 지침에서 가져왔고, 실제 표현은 조금씩 다를 수 있습니다.</p>
+    </div>
     <div class="guardband">
-      <div class="t"><span>설계가 끝나면</span><h3>설계가 코드를 지키는 세 장치</h3></div>
+      <div class="t"><span>설계가 끝나면</span><h3>코드가 설계를 지키는지 확인하는 세 장치</h3></div>
       <div class="gd"><b>지침</b><p>설계 문서에서 준수 원칙을 뽑아 에이전트 지침 파일로</p><div class="chips"><code>CLAUDE.md</code><code>AGENTS.md</code><code>GEMINI.md</code></div></div>
-      <div class="gd"><b>검사</b><p><code>run_checks</code>가 테스트 · 정적 검사, 그리고 설계의 의존 방향을 코드의 import와 대조</p><div class="chips"><code>test</code><code>lint</code><code>typecheck</code><code>arch</code></div></div>
+      <div class="gd"><b>검사</b><p><code>run_checks</code>가 테스트 · 정적 검사, 그리고 설계의 의존 방향을 코드의 import와 대조. 의존 방향 검사는 한 번 설정해야 하고, 위반은 보고만 합니다</p><div class="chips"><code>test</code><code>lint</code><code>typecheck</code><code>arch</code></div></div>
       <div class="gd"><b>판정</b><p><code>acad-harness</code>가 단계 전이 · 승인 · 검증 결과를 상태로 기록</p><div class="chips"><code class="s1">done</code><code class="s2">needs_test</code><code class="s3">verification_failed</code></div></div>
     </div>
-    <p class="terms"><b>용어</b> ASR — 아키텍처를 좌우하는 핵심 요구사항 · C&amp;C — 실행 중 구성 요소와 연결 · ADR — 아키텍처 결정 기록 · Walking Skeleton — 처음부터 끝까지 이어지는 가장 얇은 동작 경로</p>
+    <p class="terms"><b>용어</b> 드라이버 — 구조를 결정하는 요구와 제약 · ASR — 아키텍처를 좌우하는 핵심 요구사항 · Module · C&amp;C · Allocation 뷰 — 코드 구조, 실행 중 연결, 배포 위치를 각각 그린 그림 · 의존 규칙 — 어느 모듈이 어느 모듈을 불러도 되는지 정한 약속 · ADR — 아키텍처 결정 기록 · Walking Skeleton — 처음부터 끝까지 이어지는 가장 얇은 동작 경로</p>
   </div>
 </section>
 
@@ -540,7 +578,7 @@ footer a{color:#DCE5EE}
     <div class="case-h">
       <div>
         <h2 id="case-h">설계에서 끝나지 않고 구현까지<br>— 캠퍼스 이동수단 공유 시스템</h2>
-        <p class="lead">한 줄 요청에서 시작해 ACAD로 설계하고, 그 설계대로 구현 · 테스트까지 마친 교육용 프로젝트입니다. 문서 · 코드 · 발표자료를 모두 공개합니다.</p>
+        <p class="lead">한 줄 요청에서 시작해 ACAD로 설계하고, 그 설계대로 구현 · 테스트까지 마친 교육용 프로젝트입니다. 로그인 · 결제 · 지도 · 셔틀 위치는 아직 실제 서비스 대신 시연용 가짜 구현으로 돌아갑니다. 문서 · 코드 · 발표자료를 모두 공개합니다.</p>
       </div>
       <div class="links">
         <a class="lk dark" href="https://github.com/cskeum88/acad-exercise"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>저장소</a>
@@ -587,7 +625,7 @@ footer a{color:#DCE5EE}
               <div class="nd ln"><b>공통</b><small>감사 기록 · 운영 규칙 — 다른 그룹에 의존하지 않음</small></div>
             </div>
             <div class="dn" aria-hidden="true"><span>포트로만 의존</span></div>
-            <div class="nd ln k"><b>외부 연동 경계<span class="tg">T001</span></b><small>포트 5개 · 어댑터 실제 + 대역</small></div>
+            <div class="nd ln k"><b>외부 연동 경계<span class="tg">T001</span></b><small>포트 5개 · 어댑터는 실제와 가짜 구현을 짝으로</small></div>
             <div class="ad-row c3 dns" aria-hidden="true"><div class="dn"></div><div class="dn"></div><div class="dn"></div></div>
             <div class="ad-row c3">
               <div class="nd x"><b>PostgreSQL 18</b><small>고유 제약 · 결제 장부 · 셔틀 위치</small></div>
@@ -601,20 +639,20 @@ footer a{color:#DCE5EE}
               <li><b><span class="tg">I001</span>이중 예약 0</b><p>예약 가능 여부는 DB 고유 제약과 조건부 갱신으로만 판정</p></li>
               <li><b><span class="tg">I002</span>결제 정합성</b><p>기기 선점 → 장부 기록 → 토스 호출 순서, 멱등키, 웹훅은 신호로만 쓰고 결과는 조회</p></li>
               <li><b><span class="tg">P001</span>주변 조회 1초 안</b><p>2초마다 새로 만든 메모리 목록에서만 응답, 요청 중 DB 호출 없음</p></li>
-              <li><b><span class="tg">T001</span>외부 없이 검증</b><p>외부 연동은 포트 뒤 실제 · 대역 어댑터 쌍, 실서비스 모드에서 대역이 켜지면 시작 거부</p></li>
+              <li><b><span class="tg">T001</span>외부 없이 검증</b><p>외부 연동은 포트 뒤에 실제와 가짜 구현을 짝으로 두고, 실서비스 모드에서 가짜가 켜져 있으면 시작 거부</p></li>
             </ul>
-            <p class="dep"><b>의존은 한 방향</b> — 관리 → 위치 정보 → 핵심 거래, 거꾸로는 금지. <code style="color:#F0CF7E">make arch</code>가 코드의 import와 대조, 위반 0건</p>
+            <p class="dep"><b>의존은 한 방향</b> — 관리 → 위치 정보 → 핵심 거래 순으로만 허용하고 거꾸로는 금지. <code style="color:#F0CF7E">make arch</code>가 코드의 import와 대조, 위반 0건</p>
           </div>
         </div>
         <p class="ad-more"><span>원본은 <a href="https://github.com/cskeum88/acad-exercise/blob/main/docs/validation-report.md">validation-report.md</a> · <a href="https://github.com/cskeum88/acad-exercise/blob/main/docs/architecture.md">architecture.md</a></span><a href="https://cskeum88.github.io/acad-exercise/diagram-preview.html">다이어그램 15장 모아 보기 →</a></p>
       </div>
       <div>
-        <div class="subh"><h3>품질 목표를 테스트로 증명</h3><span>Stage 2의 목표 → 측정 결과</span></div>
+        <div class="subh"><h3>품질 목표를 테스트로 증명</h3><span>Stage 2의 목표 → 측정 결과 · 개발 PC(12코어) 기준, 서버 확보 후 다시 측정</span></div>
         <div class="tblwrap">
           <table class="proof">
             <thead><tr><th scope="col">ASR</th><th scope="col">완료 기준</th><th scope="col" class="how">증명 수단</th><th scope="col">결과</th></tr></thead>
             <tbody>
-              <tr><th scope="row">I001</th><td>같은 기기 동시 예약 100건 → 성공 1건</td><td class="how">Go 테스트 · 실제 PostgreSQL</td><td class="r">1 / 100</td></tr>
+              <tr><th scope="row">I001</th><td>같은 기기 동시 예약 100건 → 성공 1건</td><td class="how">Go 테스트 · 실제 PostgreSQL</td><td class="r">딱 1건 성공</td></tr>
               <tr><th scope="row">I002</th><td>결제 응답이 사라지거나 실패해도 5분 안 정리, 이중 결제 0</td><td class="how">Go 테스트 · 리뷰 결함 재현</td><td class="r">충족</td></tr>
               <tr><th scope="row">P001</th><td>피크 2천 명 부하에서 주변 조회 95%가 1초 안</td><td class="how">부하 테스트 (k6)</td><td class="r">p95 2.91ms</td></tr>
               <tr><th scope="row">T001</th><td>외부 연동을 모두 끊고 핵심 시나리오 완주</td><td class="how">브라우저 e2e · 외부 차단 리허설</td><td class="r">13개 + 리허설 통과</td></tr>
@@ -623,7 +661,8 @@ footer a{color:#DCE5EE}
             </tbody>
           </table>
         </div>
-        <p class="implnote">구현 단계 다섯(뼈대 → 기반 → 핵심 거래 → 셔틀 · 관리 → 완성)마다 완료 기준을 테스트로 증명 · Go 테스트 함수 110개 · 브라우저 e2e 14개 · 구현 화면은 <a href="https://cskeum88.github.io/acad-exercise/retro/core.html#11">회고 요약 11장</a></p>
+        <p class="implnote">구현 단계 다섯(뼈대 → 기반 → 핵심 거래 → 셔틀 · 관리 → 완성)마다 완료 기준을 테스트로 증명 · Go 테스트 함수 110개 · 브라우저 시험 14개(e2e 13 · 리허설 1) · 구현 화면은 <a href="https://cskeum88.github.io/acad-exercise/retro/core.html#11">회고 요약 11장</a></p>
+        <p class="implnote">의존 규칙 검사로는 찾을 수 없는 결함도 있습니다. 결제 · 예약 결함 4건은 <a href="https://github.com/cskeum88/acad-exercise/blob/main/docs/code-review.md">코드 리뷰</a>에서 찾아 재현 테스트와 함께 고쳤습니다.</p>
       </div>
     </div>
   </div>
@@ -638,13 +677,15 @@ footer a{color:#DCE5EE}
         <ol class="steps">
           <li><span class="n">1</span><div class="b"><b>설치 — Node.js 18 이상, 22 권장</b>
             <div class="cmd light"><code>npx -y acad-mcp@latest install</code><button class="copy" type="button" data-copy="npx -y acad-mcp@latest install" aria-label="설치 명령 복사">복사</button></div>
-            <p>PC에 있는 Claude Code · Codex CLI · Gemini CLI를 찾아 스킬과 MCP를 한 번에 등록합니다. 에이전트는 먼저 설치해 한 번 로그인해 두세요.</p>
+            <p>코딩 에이전트를 먼저 설치해 한 번 로그인해 두세요. PC에 있는 Claude Code · Codex CLI · Gemini CLI를 찾아 스킬(설계 절차 지시문)과 MCP 서버(검사 도구)를 함께 등록합니다.</p>
             <p>홈 디렉터리에 설치되므로 프로젝트마다 다시 할 필요가 없습니다. 단, <code>claude</code> 명령을 찾지 못하면 현재 폴더에 <code>.mcp.json</code>을 만듭니다.</p></div></li>
-          <li><span class="n">2</span><div class="b"><b>에이전트 다시 시작</b><p>새 스킬과 MCP 서버는 에이전트를 다시 켜야 읽힙니다.</p></div></li>
-          <li><span class="n">3</span><div class="b"><b>설치 확인</b>
+          <li><span class="n">2</span><div class="b"><b>설치 확인</b>
             <div class="cmd light"><code>npx -y acad-mcp@latest doctor</code><button class="copy" type="button" data-copy="npx -y acad-mcp@latest doctor" aria-label="확인 명령 복사">복사</button></div>
-            <p>감지가 안 되면 <code>install --client codex</code>처럼 직접 지정합니다. 지울 때는 <code>uninstall</code>.</p>
-            <p><b>업그레이드</b>는 1번 설치 명령을 다시 실행하고 에이전트를 다시 켭니다. 설치된 스킬은 저절로 갱신되지 않습니다.</p></div></li>
+            <p>마지막 줄에 “설치 정상입니다”가 나오면 됩니다.</p></div></li>
+          <li><span class="n">3</span><div class="b"><b>프로젝트 폴더에서 시작</b>
+            <div class="cmd light"><code>cd my-project &amp;&amp; claude</code><button class="copy" type="button" data-copy="cd my-project &amp;&amp; claude" aria-label="시작 명령 복사">복사</button></div>
+            <p><code>my-project</code>는 내 프로젝트 폴더입니다. 새로 시작한다면 빈 폴더를 먼저 만드세요. Codex는 <code>codex</code>, Gemini는 <code>gemini</code>로 켭니다.</p>
+            <p>켜 둔 에이전트는 껐다 켜야 새 스킬을 읽습니다. 표의 시작 문장을 입력하면 설계가 시작되고, 문서는 이 폴더의 <code>docs/</code>에 생깁니다.</p></div></li>
         </ol>
       </div>
       <div>
@@ -659,9 +700,19 @@ footer a{color:#DCE5EE}
             </tbody>
           </table>
         </div>
+        <p class="alt-call">Codex CLI는 <code>/acad</code> 대신 <code>$acad</code>로, Gemini CLI는 <code>/acad-workflow</code>로 시작합니다.</p>
         <p class="mine"><b>내가 할 일은 확인 지점에서</b> — 질문에 답하고, 모르면 모른다고 하고, 빠진 것을 고친 뒤 승인합니다. 경로가 애매하면 에이전트가 먼저 묻습니다.</p>
       </div>
     </div>
+
+    <dl class="facts">
+      <div><dt>걸리는 시간</dt><dd>설계 다섯 단계 기준으로 실제 프로젝트는 5일 정도, 혼자나 소규모 팀이 쓰는 간단한 프로젝트는 1~2일을 예상합니다.</dd></div>
+      <div><dt>비용</dt><dd>개인 학습 · 비상업적 사용은 무료입니다. Claude Code · Codex 같은 코딩 에이전트 요금은 별도입니다.</dd></div>
+      <div><dt>회사에서 사용</dt><dd>업무에 쓰려면 먼저 <a href="#contact">메일로 문의</a>해 주세요.</dd></div>
+      <div><dt>내 코드</dt><dd>ACAD-MCP는 내 PC에서 실행되고 코드를 외부로 보내지 않습니다. AI 서비스로 가는 내용은 쓰는 에이전트의 정책을 따릅니다.</dd></div>
+      <div><dt>업그레이드</dt><dd>1번 설치 명령을 다시 실행하고 에이전트를 다시 켭니다. 설치된 스킬은 저절로 갱신되지 않습니다.</dd></div>
+      <div><dt>제거</dt><dd><code>npx -y acad-mcp@latest uninstall</code> — 스킬과 MCP 등록만 지우고 프로젝트 파일은 그대로 둡니다.</dd></div>
+    </dl>
 
     <div class="more">
       <p>자세히</p>
@@ -673,10 +724,20 @@ footer a{color:#DCE5EE}
             <tbody>
               <tr><th scope="row">Claude Code</th><td><code>/acad</code></td><td><code>CLAUDE.md</code></td><td><code>~/.claude/skills/acad</code> · <code>~/.claude.json</code></td></tr>
               <tr><th scope="row">Codex CLI</th><td><code>$acad</code></td><td><code>AGENTS.md</code></td><td><code>~/.codex/skills/acad</code> · <code>~/.codex/config.toml</code></td></tr>
-              <tr><th scope="row">Gemini CLI</th><td>MCP 프롬프트 <code>acad-workflow</code></td><td><code>GEMINI.md</code></td><td><code>install</code>이 함께 등록</td></tr>
+              <tr><th scope="row">Gemini CLI</th><td><code>/acad-workflow</code></td><td><code>GEMINI.md</code></td><td><code>~/.gemini/skills/acad</code> · <code>~/.gemini/settings.json</code></td></tr>
               <tr><th scope="row">VS Code</th><td>Copilot 에이전트 모드</td><td>—</td><td><code>.vscode/mcp.json</code>에 직접 등록</td></tr>
             </tbody>
           </table>
+          <p>VS Code는 프로젝트 루트에 <code>.vscode/mcp.json</code>을 만들고 아래 내용을 넣습니다.</p>
+          <pre class="json"><code>{
+  "servers": {
+    "acad-mcp": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "acad-mcp@latest"]
+    }
+  }
+}</code></pre>
         </div>
       </details>
       <details>
@@ -703,8 +764,8 @@ footer a{color:#DCE5EE}
             <thead><tr><th scope="col">증상</th><th scope="col">해결</th></tr></thead>
             <tbody>
               <tr><th scope="row"><code>command not found: npx</code></th><td>Node.js를 설치합니다. 22를 권장합니다.</td></tr>
-              <tr><th scope="row">“설치된 코딩 에이전트를 찾지 못했습니다”</th><td>에이전트를 설치해 한 번 실행하고, 터미널을 새로 열어 다시 시도합니다. 그래도 안 되면 <code>install --client claude-code</code>처럼 직접 지정합니다.</td></tr>
-              <tr><th scope="row"><code>/acad</code>가 안 뜸</th><td>에이전트를 다시 켭니다. 그래도 안 되면 <code>doctor</code>로 확인합니다.</td></tr>
+              <tr><th scope="row">“설치된 코딩 에이전트를 찾지 못했습니다”</th><td>에이전트를 설치해 한 번 실행하고, 터미널을 새로 열어 다시 시도합니다. 그래도 안 되면 <code>npx -y acad-mcp@latest install --client claude-code</code>처럼 직접 지정합니다. Codex는 <code>codex</code>, Gemini는 <code>gemini</code>입니다.</td></tr>
+              <tr><th scope="row"><code>/acad</code>가 안 뜸</th><td>에이전트를 다시 켭니다. 그래도 안 되면 2번 설치 확인 명령을 실행합니다.</td></tr>
               <tr><th scope="row"><code>doctor</code>에 <code>✗</code>가 있음</th><td>함께 나온 해결 명령을 실행하고 에이전트를 다시 켭니다.</td></tr>
               <tr><th scope="row">업그레이드했는데 예전대로 동작</th><td>에이전트를 다시 켭니다. MCP 서버는 세션을 시작할 때의 버전으로 계속 돕니다.</td></tr>
               <tr><th scope="row">기존 프로젝트인데 새로 설계하려 함</th><td>“기존 코드를 이어서 개선한다”고 분명히 말합니다.</td></tr>
@@ -759,8 +820,8 @@ footer a{color:#DCE5EE}
       </div>
       <div class="contact" id="contact">
         <p class="ck">CONTACT</p>
-        <h3>교육 · 컨설팅 문의</h3>
-        <p class="d">팀에 ACAD를 도입하는 교육이나 아키텍처 설계 컨설팅은 메일로 문의해 주세요.</p>
+        <h3>회사 사용 · 교육 · 컨설팅 문의</h3>
+        <p class="d">회사 업무에 ACAD를 쓰거나, 팀 교육 · 아키텍처 설계 컨설팅이 필요하면 메일로 문의해 주세요.</p>
         <div class="row">
           <a class="btn pri" href="#contact" data-mail>메일 쓰기</a>
           <button class="copy" type="button" data-copy-mail aria-label="이메일 주소 복사">주소 복사</button>
@@ -776,14 +837,14 @@ footer a{color:#DCE5EE}
 <footer>
   <div class="wrap">
     <span>ACAD-MCP v0.9.1 · © 금창섭</span>
-    <span>서버 코드 MIT · ACAD 방법론 문서(스킬)는 개인 학습 · 비상업적 사용 · <a href="https://www.npmjs.com/package/acad-mcp">npm</a> · <a href="#contact" data-mail>교육 · 컨설팅 문의</a></span>
+    <span>서버 코드 MIT · ACAD 방법론 문서(스킬)는 개인 학습 · 비상업적 사용 · <a href="https://www.npmjs.com/package/acad-mcp">npm</a> · <a href="#contact" data-mail>회사 사용 · 교육 · 컨설팅 문의</a></span>
   </div>
 </footer>
 
 <script>
 (function(){
   var a=['cskeum','bigpicturelabs.io'].join('@');
-  var q='?subject='+encodeURIComponent('[ACAD] 교육 · 컨설팅 문의')+'&body='+encodeURIComponent('소속:\r\n대상 · 인원:\r\n원하는 형태 (교육 / 컨설팅):\r\n희망 시기:\r\n');
+  var q='?subject='+encodeURIComponent('[ACAD] 문의')+'&body='+encodeURIComponent('소속:\r\n대상 · 인원:\r\n문의 내용 (회사 사용 / 교육 / 컨설팅):\r\n희망 시기:\r\n');
   document.querySelectorAll('[data-mail]').forEach(function(el){el.href='mailto:'+a+q});
   document.querySelectorAll('[data-addr]').forEach(function(el){el.textContent=a});
   document.querySelectorAll('[data-copy-mail]').forEach(function(el){el.setAttribute('data-copy',a)});
