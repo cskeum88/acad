@@ -45,6 +45,7 @@ p{margin:0}
 h2{margin:0 0 14px;font-size:clamp(28px,3.4vw,38px);line-height:1.32;letter-spacing:-.02em;font-weight:800}
 .lead{margin:0 0 36px;font-size:18px;color:var(--ink2);max-width:800px}
 h3{margin:0;font-size:20px;line-height:1.4;font-weight:750;letter-spacing:-.01em}
+.nw{white-space:nowrap}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;border-radius:8px;z-index:100}.skip:focus{left:8px}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
@@ -279,11 +280,19 @@ summary span{font-weight:500;font-size:14.5px;color:var(--ink3)}
 .dbody p{font-size:15.5px;color:var(--ink2)}
 
 /* author */
-.author{margin-top:96px;border-top:1px solid var(--line2);padding:44px 0 84px;display:flex;flex-wrap:wrap;gap:32px;align-items:center}
-.author img{flex:none;width:140px;height:auto;border-radius:12px;box-shadow:0 10px 26px rgba(14,26,40,.16)}
-.author .tx{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:8px}
-.author .who{font-size:21px;font-weight:800}
-.author .bk{font-size:15px;color:var(--ink3)}
+.author{margin-top:96px;border-top:1px solid var(--line2);padding:44px 0 84px;display:grid;grid-template-columns:140px minmax(0,1fr) 400px;gap:32px;align-items:center}
+.author img{width:140px;height:auto;border-radius:12px;box-shadow:0 10px 26px rgba(14,26,40,.16)}
+.author .tx{min-width:0;display:flex;flex-direction:column;gap:8px}
+.contact{background:var(--navy);color:#fff;border-radius:var(--r);padding:22px 24px;display:flex;flex-direction:column;gap:8px}
+.contact .ck{font-size:13px;font-weight:700;color:var(--gold)}
+.contact h3{color:#fff;font-size:20px}
+.contact p.d{font-size:15px;line-height:1.6;color:#DCE5EE}
+.contact .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:6px}
+.contact .btn{min-height:44px;padding:0 18px;font-size:15px}
+.contact .addr{font-family:var(--mono);font-size:14px;color:#F2F5F8;overflow-wrap:anywhere}
+.author .who{font-size:21px;font-weight:800;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.tagx{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border-radius:999px;background:var(--navy);color:var(--gold);font-size:14.5px;font-weight:750;letter-spacing:-.01em}
+.author .bk{font-size:15px;color:var(--ink3);text-wrap:balance}
 .author p.q{font-size:16.5px;color:var(--ink2);max-width:780px}
 
 footer{background:var(--dark);color:#9AA8B8;font-size:14px}
@@ -310,6 +319,9 @@ footer a{color:#DCE5EE}
 @media (max-width:860px){
   .hero-top{grid-template-columns:minmax(0,1fr);gap:36px}
   .start{grid-template-columns:minmax(0,1fr)}
+  .author{grid-template-columns:110px minmax(0,1fr);gap:24px}
+  .author img{width:110px}
+  .contact{grid-column:1 / -1}
   .nav ul{display:none}
 }
 @media (max-width:600px){
@@ -364,6 +376,9 @@ footer a{color:#DCE5EE}
   .agt tr{padding:10px 0;border-bottom:1px solid #EEF0F3}
   .agt th,.agt td{padding:2px 0;border:none}
   .nav .npm span{display:none}
+  .author{grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:start}
+  .author img{width:72px;margin-top:6px}
+  .author .who{font-size:19px}
   .cta .works{display:none}
 }
 </style>
@@ -377,9 +392,9 @@ footer a{color:#DCE5EE}
     <ul>
       <li><a href="#why">왜 필요한가</a></li>
       <li><a href="#how">다섯 단계</a></li>
-      <li><a href="#case">실습 사례</a></li>
+      <li><a href="#case">적용 사례</a></li>
       <li><a href="#start">시작하기</a></li>
-      <li><a href="#author">저자</a></li>
+      <li><a href="#author">저자 · 문의</a></li>
     </ul>
     <a class="npm" href="https://www.npmjs.com/package/acad-mcp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5z"/><path d="M3.3 7.5 12 12l8.7-4.5M12 22V12"/></svg><span>npm 패키지</span></a>
   </div>
@@ -394,7 +409,7 @@ footer a{color:#DCE5EE}
         <p class="sub">AI 코딩 에이전트가 코드를 쓰기 전에 <b>설계부터 하게 만드는 툴킷</b>입니다. 설계 문서 다섯 개를 단계마다 사람이 승인하고, 그 설계를 코드가 지키는지 검사합니다.</p>
         <div class="cta">
           <a class="btn pri" href="#start">1분 설치</a>
-          <a class="btn alt" href="#case">실습 사례 보기</a>
+          <a class="btn alt" href="#case">적용 사례 보기</a>
           <span class="works">Claude Code · Codex CLI · Gemini CLI</span>
         </div>
       </div>
@@ -427,9 +442,9 @@ footer a{color:#DCE5EE}
   </div>
 </header>
 
-<section class="stats" aria-label="실습에서 측정한 결과">
+<section class="stats" aria-label="적용 사례에서 측정한 결과">
   <div class="wrap">
-    <div class="st-h"><b>실습 사례에서 측정한 결과<br>캠퍼스 이동수단 공유 시스템</b><a href="#case">사례 자세히 보기 →</a></div>
+    <div class="st-h"><b>적용 사례에서 측정한 결과<br>캠퍼스 이동수단 공유 시스템</b><a href="#case">사례 자세히 보기 →</a></div>
     <div class="st"><b>1 / 100</b><span>같은 기기 동시 예약 100건 중 성공 — 이중 예약 0</span></div>
     <div class="st"><b>2.91ms</b><span>피크 2천 명 부하에서 주변 조회 p95 (목표&nbsp;1초)</span></div>
     <div class="st"><b>85.8%</b><span>테스트가 실행한 코드 비율 (목표&nbsp;80%)</span></div>
@@ -519,7 +534,7 @@ footer a{color:#DCE5EE}
     <div class="case-h">
       <div>
         <h2 id="case-h">설계에서 끝나지 않고 구현까지<br>— 캠퍼스 이동수단 공유 시스템</h2>
-        <p class="lead">한 줄 요청에서 시작해 ACAD로 설계하고, 그 설계대로 구현 · 테스트까지 마친 실습입니다. 문서 · 코드 · 발표자료를 모두 공개합니다.</p>
+        <p class="lead">한 줄 요청에서 시작해 ACAD로 설계하고, 그 설계대로 구현 · 테스트까지 마친 교육용 프로젝트입니다. 문서 · 코드 · 발표자료를 모두 공개합니다.</p>
       </div>
       <div class="links">
         <a class="lk dark" href="https://github.com/cskeum88/acad-exercise"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>저장소</a>
@@ -682,9 +697,19 @@ footer a{color:#DCE5EE}
       <img src="img/book.jpg" alt="저서 『AI 시대, 개발자는 어떻게 진화하는가』 표지" loading="lazy" width="560" height="564">
       <div class="tx">
         <p class="kicker" style="margin:0">AUTHOR</p>
-        <p class="who">금창섭 — 아키텍트 · 공학박사</p>
-        <p class="bk">『AI 시대, 개발자는 어떻게 진화하는가 — 구현에서 설계로, GPT AI와 함께하는 전환 가이드』</p>
-        <p class="q">「코딩은 AI가, 설계는 내가」는 이 책의 표지 문장입니다. ACAD-MCP는 같은 생각을 AI 코딩 에이전트 안에 옮긴 도구입니다.</p>
+        <p class="who">금창섭 — 아키텍트 · 공학박사<span class="tagx">아키텍처 × 바이브 코딩</span></p>
+        <p class="bk">저서 『AI 시대, 개발자는 어떻게 진화하는가』 — 개발자의 역할이 구현에서 설계로 옮겨 가는 길</p>
+        <p class="q">「코딩은 AI가, 설계는 내가」는 이 책의 표지 문장입니다. ACAD 방법론과 <span class="nw">ACAD-MCP</span>는 이 생각을 AI 코딩 에이전트 안에 옮긴 것입니다.</p>
+      </div>
+      <div class="contact" id="contact">
+        <p class="ck">CONTACT</p>
+        <h3>교육 · 컨설팅 문의</h3>
+        <p class="d">팀에 ACAD를 도입하는 교육이나 아키텍처 설계 컨설팅은 메일로 문의해 주세요.</p>
+        <div class="row">
+          <a class="btn pri" href="#contact" data-mail>메일 쓰기</a>
+          <button class="copy" type="button" data-copy-mail aria-label="이메일 주소 복사">주소 복사</button>
+        </div>
+        <p class="addr" data-addr>cskeum [at] bigpicturelabs.io</p>
       </div>
     </div>
   </div>
@@ -695,14 +720,22 @@ footer a{color:#DCE5EE}
 <footer>
   <div class="wrap">
     <span>ACAD-MCP v0.9.1 · © 금창섭</span>
-    <span>서버 코드 MIT · ACAD 방법론 문서(스킬)는 개인 학습 · 비상업적 사용 · <a href="https://www.npmjs.com/package/acad-mcp">npm</a></span>
+    <span>서버 코드 MIT · ACAD 방법론 문서(스킬)는 개인 학습 · 비상업적 사용 · <a href="https://www.npmjs.com/package/acad-mcp">npm</a> · <a href="#contact" data-mail>교육 · 컨설팅 문의</a></span>
   </div>
 </footer>
 
 <script>
+(function(){
+  var a=['cskeum','bigpicturelabs.io'].join('@');
+  var q='?subject='+encodeURIComponent('[ACAD] 교육 · 컨설팅 문의')+'&body='+encodeURIComponent('소속:\r\n대상 · 인원:\r\n원하는 형태 (교육 / 컨설팅):\r\n희망 시기:\r\n');
+  document.querySelectorAll('[data-mail]').forEach(function(el){el.href='mailto:'+a+q});
+  document.querySelectorAll('[data-addr]').forEach(function(el){el.textContent=a});
+  document.querySelectorAll('[data-copy-mail]').forEach(function(el){el.setAttribute('data-copy',a)});
+})();
 document.querySelectorAll('.copy').forEach(function(b){
+  var label=b.textContent;
   b.addEventListener('click',function(){
-    var t=b.getAttribute('data-copy'),done=function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent='복사';b.classList.remove('ok')},1600)};
+    var t=b.getAttribute('data-copy'),done=function(){b.textContent='복사됨';b.classList.add('ok');setTimeout(function(){b.textContent=label;b.classList.remove('ok')},1600)};
     if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,function(){})}
     else{var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){}a.remove()}
   });
