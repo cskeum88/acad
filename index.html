@@ -425,7 +425,7 @@ footer a{color:#DCE5EE}
 
 <nav class="nav" aria-label="주 메뉴">
   <div class="wrap">
-    <a class="brand" href="#top"><b>ACAD-MCP</b></a><a class="ver" href="https://www.npmjs.com/package/acad-mcp" title="npm 패키지 페이지">npm v0.9.1</a>
+    <a class="brand" href="#top"><b>ACAD-MCP</b></a><a class="ver" href="https://www.npmjs.com/package/acad-mcp" title="npm 패키지 페이지">npm v<span data-npm-version>0.10.0</span></a>
     <ul>
       <li><a href="#why">왜 필요한가</a></li>
       <li><a href="#how">다섯 단계</a></li>
@@ -462,7 +462,7 @@ footer a{color:#DCE5EE}
     <div class="fm" aria-label="ACAD 흐름 한눈에">
       <div class="fm-h"><b>한눈에 보는 흐름</b><span>AI가 초안을 쓰고, 사람이 단계마다 승인하고, 코드가 설계를 지키는지 확인합니다</span></div>
       <div class="fm-row">
-        <div class="fm-n design"><span class="k">한 줄 요청 → 설계 다섯 단계 · docs/에 문서 다섯 개</span>
+        <div class="fm-n design"><span class="k">한 줄 요청 → 설계 다섯 단계 · docs/acad/에 문서 다섯 개</span>
           <ol class="st5" aria-label="설계 다섯 단계 — 단계 사이마다 사람 승인">
             <li>스토리</li><li>드라이버</li><li>아키텍처</li><li>검증</li><li>구현 계획</li>
           </ol>
@@ -505,8 +505,8 @@ footer a{color:#DCE5EE}
           <tr><th scope="row">시작</th><td>요청을 받자마자 코드부터</td><td class="acad">맥락 질문 → 설계 문서 → 승인 → 코드</td></tr>
           <tr><th scope="row">품질 목표</th><td>“빨라야 한다” 같은 바람</td><td class="acad">측정할 수 있는 수치<span class="ex">예: 피크 2천 명에서 주변 조회 95%가 1초 안</span></td></tr>
           <tr><th scope="row">결정 근거</th><td>대화 기록 속에 흩어져 사라짐</td><td class="acad">ADR에 버린 대안과 감수한 결과까지</td></tr>
-          <tr><th scope="row">다음 세션</th><td>에이전트에게 처음부터 다시 설명</td><td class="acad">docs/ 문서와 지침 파일을 읽고 이어 받음</td></tr>
-          <tr><th scope="row">완료</th><td>“다 됐습니다”라는 선언</td><td class="acad">테스트 · 의존 규칙 검사 결과와 상태 기록</td></tr>
+          <tr><th scope="row">다음 세션</th><td>에이전트에게 처음부터 다시 설명</td><td class="acad">docs/acad/ 문서와 지침 파일을 읽고 이어 받음</td></tr>
+          <tr><th scope="row">완료</th><td>“다 됐습니다”라는 선언</td><td class="acad">시나리오별 테스트 대응표 · 테스트 · 의존 규칙 검사 결과와 상태 기록</td></tr>
         </tbody>
       </table>
     </div>
@@ -563,15 +563,15 @@ footer a{color:#DCE5EE}
         <li class="u"><span class="who2">나</span><p>메신저로 예약하다 보니 자꾸 겹칩니다. 직원이 예약하고 총무팀이 관리합니다.</p></li>
         <li><span class="who2">에이전트</span><p>시스템 정의와 범위를 작성했습니다. In-Scope(포함할 범위)에서 빠진 기능이 있나요?</p></li>
         <li class="u"><span class="who2">나</span><p>반납이 늦을 때 알림이 빠졌습니다. 넣어 주세요. 나머지는 맞습니다.</p></li>
-        <li class="f"><span class="who2">파일 생성</span><p>그림 · 시나리오 · 제약도 같은 방식으로 확인하고, 1단계를 확정하면 <code>docs/arch-story.md</code>가 생깁니다.</p></li>
+        <li class="f"><span class="who2">파일 생성</span><p>그림 · 시나리오 · 제약도 같은 방식으로 확인하고, 1단계를 확정하면 <code>docs/acad/arch-story.md</code>가 생깁니다.</p></li>
       </ol>
       <p class="implnote">이해를 돕기 위한 예시입니다. 에이전트의 질문은 ACAD의 1단계 지침에서 가져왔고, 실제 표현은 조금씩 다를 수 있습니다.</p>
     </div>
     <div class="guardband">
       <div class="t"><span>설계가 끝나면</span><h3>코드가 설계를 지키는지 확인하는 세 장치</h3></div>
       <div class="gd"><b>지침</b><p>설계 문서에서 준수 원칙을 뽑아 에이전트 지침 파일로</p><div class="chips"><code>CLAUDE.md</code><code>AGENTS.md</code><code>GEMINI.md</code></div></div>
-      <div class="gd"><b>검사</b><p><code>run_checks</code>가 테스트 · 정적 검사, 그리고 설계의 의존 방향을 코드의 import와 대조. 의존 방향 검사는 한 번 설정해야 하고, 위반은 보고만 합니다</p><div class="chips"><code>test</code><code>lint</code><code>typecheck</code><code>arch</code></div></div>
-      <div class="gd"><b>판정</b><p><code>acad-harness</code>가 단계 전이 · 승인 · 검증 결과를 상태로 기록</p><div class="chips"><code class="s1">done</code><code class="s2">needs_test</code><code class="s3">verification_failed</code></div></div>
+      <div class="gd"><b>검사</b><p><code>run_checks</code>가 테스트 · 정적 검사 · 커버리지, 그리고 설계의 의존 방향을 코드의 import와 대조. <code>check_consistency</code>는 설계 문서끼리의 추적(드라이버 ID · 시퀀스 명칭 · 시나리오별 테스트)을 확인. 의존 방향과 커버리지 검사는 한 번 설정해야 하고, 결과는 보고만 합니다</p><div class="chips"><code>test</code><code>lint</code><code>typecheck</code><code>arch</code><code>coverage</code></div></div>
+      <div class="gd"><b>판정</b><p><code>acad-harness</code>가 단계 전이 · 승인 · 검증 결과를 상태로 기록. 완료 전에 시나리오별 테스트 대응표를 확인</p><div class="chips"><code class="s1">done</code><code class="s2">needs_test</code><code class="s3">verification_failed</code></div></div>
     </div>
     <p class="terms"><b>용어</b> 드라이버 — 구조를 결정하는 요구와 제약 · ASR — 아키텍처를 좌우하는 핵심 요구사항 · Module · C&amp;C · Allocation 뷰 — 코드 구조, 실행 중 연결, 배포 위치를 각각 그린 그림 · 의존 규칙 — 어느 모듈이 어느 모듈을 불러도 되는지 정한 약속 · ADR — 아키텍처 결정 기록 · Walking Skeleton — 처음부터 끝까지 이어지는 가장 얇은 동작 경로</p>
   </div>
@@ -721,7 +721,7 @@ footer a{color:#DCE5EE}
           <li><span class="n">3</span><div class="b"><b>프로젝트 폴더에서 시작</b>
             <div class="cmd light"><code>cd my-project &amp;&amp; claude</code><button class="copy" type="button" data-copy="cd my-project &amp;&amp; claude" aria-label="시작 명령 복사">복사</button></div>
             <p><code>my-project</code>는 내 프로젝트 폴더입니다. 새로 시작한다면 빈 폴더를 먼저 만드세요. Codex는 <code>codex</code>, Gemini는 <code>gemini</code>로 켭니다.</p>
-            <p>켜 둔 에이전트는 껐다 켜야 새 스킬을 읽습니다. 표의 시작 문장을 입력하면 설계가 시작되고, 문서는 이 폴더의 <code>docs/</code>에 생깁니다.</p></div></li>
+            <p>켜 둔 에이전트는 껐다 켜야 새 스킬을 읽습니다. 표의 시작 문장을 입력하면 설계가 시작되고, 문서는 이 폴더의 <code>docs/acad/</code>에 생깁니다. 예전 버전으로 시작해 <code>docs/</code> 바로 아래에 문서가 있는 프로젝트는 그 위치를 그대로 씁니다.</p></div></li>
         </ol>
       </div>
       <div>
@@ -820,21 +820,23 @@ footer a{color:#DCE5EE}
               <tr><th scope="row">오픈소스를 참고할 때</th><td>라이선스부터 확인합니다. 소스 · 테스트 코드 · 테스트 케이스 목록은 가져오지 않고, 테스트는 새 설계 문서에서 도출합니다.</td></tr>
               <tr><th scope="row">기능을 추가 · 변경할 때</th><td>어느 단계부터 영향을 받는지 먼저 판정하고, 그 단계부터 5단계까지 문서를 순서대로 갱신합니다.</td></tr>
               <tr><th scope="row">의존 규칙을 검사할 때</th><td>구현 초기에 검사 명령을 한 번 설정합니다. npm은 <code>arch</code> 스크립트, Go · Python은 <code>make arch</code>입니다. 설정이 없으면 <code>skipped</code>로 표시되고, 위반은 보고만 할 뿐 완료를 막지 않습니다.</td></tr>
+              <tr><th scope="row">구현을 완료 판정할 때</th><td>에이전트가 시나리오별 테스트 대응표에서 빈 곳(테스트가 없는 시나리오 등)을 보여 주면, 보완할지 넘어갈지 정해 알려 줍니다. 넘어가면 그 사유가 기록에 남습니다.</td></tr>
             </tbody>
           </table>
         </div>
       </details>
       <details>
-        <summary>MCP 도구 7개<span>설계 시작부터 검사까지</span></summary>
+        <summary>MCP 도구 8개<span>설계 시작부터 검사까지</span></summary>
         <div class="dbody">
           <ul class="tools">
             <li><code>start_acad_workflow</code>설계 시작 — 실행 계약과 Stage 1 지침</li>
             <li><code>advance_stage</code>단계 전환 — 앞 산출물을 확인한 뒤 다음 단계</li>
             <li><code>validate_diagram</code>Mermaid · PlantUML 문법 검증과 수정 힌트</li>
-            <li><code>read_acad_docs</code>docs/의 설계 문서를 읽어 코딩 에이전트에 전달</li>
+            <li><code>read_acad_docs</code>docs/acad/의 설계 문서를 읽어 코딩 에이전트에 전달 (예전 프로젝트는 docs/)</li>
             <li><code>create_agent_instructions</code>에이전트별 지침 파일 생성</li>
-            <li><code>run_checks</code>런타임별 test · lint · typecheck · arch(의존 규칙) 실행</li>
+            <li><code>run_checks</code>런타임별 test · lint · typecheck · arch(의존 규칙) · coverage 실행 — arch · coverage는 보고만</li>
             <li><code>get_acad_status</code>서버와 번들 스킬 버전 확인</li>
+            <li><code>check_consistency</code>설계 문서끼리의 추적 확인 — 끊긴 ID 참조 · 시퀀스 명칭 · 시나리오별 테스트 대응표 (보고만)</li>
           </ul>
         </div>
       </details>
@@ -872,7 +874,7 @@ footer a{color:#DCE5EE}
 
 <footer>
   <div class="wrap">
-    <span>ACAD-MCP v0.9.1 · © 금창섭</span>
+    <span>ACAD-MCP v<span data-npm-version>0.10.0</span> · © 금창섭</span>
     <span>서버 코드 MIT · ACAD 방법론 문서(스킬)는 개인 학습 · 비상업적 사용 · <a href="https://www.npmjs.com/package/acad-mcp">npm</a> · <a href="#contact" data-mail>회사 사용 · 교육 · 컨설팅 문의</a></span>
   </div>
 </footer>
@@ -893,6 +895,13 @@ document.querySelectorAll('.copy').forEach(function(b){
     else{var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){}a.remove()}
   });
 });
+(function(){
+  // 버전 표기 — 고정 값을 넣어 두고, 열릴 때 npm 최신 버전으로 갱신한다 (실패하면 고정 값 그대로)
+  if(!window.fetch)return;
+  fetch('https://registry.npmjs.org/acad-mcp/latest').then(function(r){return r.ok?r.json():null}).then(function(d){
+    if(d&&/^\d+\.\d+\.\d+$/.test(d.version))document.querySelectorAll('[data-npm-version]').forEach(function(el){el.textContent=d.version});
+  }).catch(function(){});
+})();
 (function(){
   var links=[].slice.call(document.querySelectorAll('.nav ul a'));
   var secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
